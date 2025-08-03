@@ -1,0 +1,36 @@
+table.game > tr,td,th{
+    border-color:rgb(8, 129, 151);
+    padding:7px;
+    border-collapse:collapse;
+    font-size:large;
+    color:rgb(129, 40, 40);
+    font-family:Philosopher;
+    font-weight:bolder;
+    background-color: rgb(197, 213, 216);
+}
+
+table.game caption{
+ font-size: 50px;
+ font-family: Philosopher;
+ font-weight:bold;
+ color:whitesmoke;
+}
+
+
+table.mph th,tr,td{
+    float:right;
+    border:1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: smaller;
+  }
+  
+  div#mp >body{
+  text-align: center;}
+
+  
+
+
+
+
+

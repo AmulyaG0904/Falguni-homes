@@ -1,0 +1,127 @@
+body {font-family:EB Garamound;
+color:azure;}
+h1{
+  font-family:Playfair Display;
+  text-shadow:#f1f1f1;
+  color:brown;
+}
+h1::first-letter{
+  font-size:70px;
+}
+
+address{
+  font-family: Lora;
+  font-size:medium
+
+}
+
+h3.falguni{
+    
+    margin:20px;
+    border-left:12px solid black;
+    background-color: lightskyblue;
+}
+       
+
+        table.game figcaption{
+          text-align:"center";
+        }
+        /* Style the tab */
+        .tab {
+          overflow: hidden;
+          border: 1px solid #ccc;
+          background-color : #f1f1f1;
+        }
+        
+        /* Style the buttons inside the tab */
+        .tab button {
+          background-color: inherit;
+          float: left;
+          border: none;
+          outline: none;
+          cursor: pointer;
+          padding: 14px 16px;
+          transition: 0.3s;
+          font-size: 17px;
+        }
+        
+        /* Change background color of buttons on hover */
+        .tab button:hover {
+          background-color: #ddd;
+        }
+        
+        /* Create an active/current tablink class */
+        .tab button.active {
+          background-color: #ccc;
+        }
+        
+        /* Style the tab content */
+        .tabcontent {
+          display: none;
+          padding: 6px 12px;
+          border: 1px solid #ccc;
+          border-top: none;
+
+        }
+        
+        /* Style the close button */
+        .topright {
+          float: right;
+          cursor: pointer;
+          font-size: 28px;
+        }
+        
+        .topright:hover {color: red;}
+        .move{
+          direction:left;
+          width:50px;
+          height:100px;
+          padding-top:90%;
+          font-size: 70px;
+        }
+        
+        table.game tr,td,th{
+          border-color:rgb(8, 129, 151);
+          padding:7px;
+          border-collapse:collapse;
+          font-size:large;
+          color:rgb(129, 40, 40);
+          font-family:Philosopher;
+          font-weight:bolder;
+          background-color: rgb(197, 213, 216);
+      }
+      table.game caption{
+        font-size: 50px;
+        font-family: Philosopher;
+        font-weight:bold;
+        color:whitesmoke;
+       }
+       
+      div#mp fieldset
+      {
+        background: #e98099;
+        background: linear-gradient(to right, #d5a097, #FF416C);
+        background-repeat: no-repeat;
+        font-family:Play;
+      }
+
+      div.tab, div.tab button.tablinks{
+        background-image: linear-gradient(-20deg, #2b5876 0%, #4e4376 100%);
+        font-family:Varela;
+        color:white;
+
+      }
+      body{
+        background: linear-gradient(-180deg, #BCC5CE 0%, #929EAD 98%), radial-gradient(at top left, rgba(255,255,255,0.30) 0%, rgba(0,0,0,0.30) 100%);
+ background-blend-mode: screen;
+      }
+
+      summary{
+        font-family:Laila;
+      }
+
+      div#phar fieldset{
+        background-image: linear-gradient(to right, #f78ca0 0%, #f9748f 19%, #fd868c 60%, #fe9a8b 100%);
+        font-family: Play;
+      }
+      

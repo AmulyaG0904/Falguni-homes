@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="Login.css">
+       
+        <title>Login Form Using HTML And CSS Only</title>
+        
+    </head>
+    <body>
+        <script src="login.js"></script>
+        <div class="container" id="container">
+            <div class="form-container log-in-container">
+                <form name="myform" onsubmit="return validate()" action="#">
+                    <h1>Falguni Homes</h1>
+                    <span>Sign Up</span>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="text" name="number" placeholder="9567xxxxxx" minlength="10" maxlength="10" required>
+                    <span id="numloc"></span>
+                    <input type="email" id="mail" placeholder="Email" required>
+                    <input type="password"  placeholder="Password" id="Password" required>
+                    <input type="password" placeholder="Confirm Password" id="ConfirmPassword" required>
+                    <span id="wor"></span>
+                    <a href="#">Forgot your password?</a>
+                    <button id="submit" name="submit" onclick="return pass_Validate()">Log In</button>
+                    <br>
+                    <button><a href="mainfinal.html">NEXT</a></button>
+                    </form>
+            </div>
+            <div class="overlay-container">
+            <div class="overlay">
+                    <div class="overlay-panel overlay-right">
+                        <img src="Sobha.png" height="480" width="400">
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+    </body>
+</html>

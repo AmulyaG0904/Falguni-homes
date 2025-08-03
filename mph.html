@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MPH HALL</title>
+        <style>
+            table,th,td{
+                border:1px solid black;
+                border-collapse: collapse;
+                text-align: center;
+                font-size: smaller;
+            }
+            body{
+            text-align: center;}
+
+        </style>
+    </head>
+    <body style="background-color: blanchedalmond;" align="justify";>
+        <h1 align="center"><u>MULTI-PURPOSE HALL</u></h1>
+        <form>
+            <fieldset>
+                <legend align="left">PARTICULARS</legend>
+            <b>Select The Event:</b> <select name="event" id="event">
+                <option selected>-----Select Event -----</option>
+                <option>Birthday Party</option>
+                <option>Family Events</option>
+                <option>Get together</option>
+                <option>Public Events</option>
+                <option>Others</option>
+                </select><br><br><br>
+              <b>Select The Hall:</b><select name="hall" id="hall">
+                    <option selected>-----Select Hall-----</option>
+                    <option>Hall-1</option>
+                    <option>Hall-2</option>
+                    <option>Hall-3</option>
+                    <option>Hall-4</option>
+                    </select><br><br><br>
+
+                    <label for="abc"><b>Select a date:</b></label><br>
+                        <input type="date" id="abc" name="abc"><br><br><br>
+           
+           
+                    <label for="appt"><b>Select a time:</b></label><br>
+                        <input type="time" id="appt" name="appt">
+                        <select name="time" id="time">
+                            
+                            <option selected>AM</option>
+                        <option>PM</option>
+                        </select><br>
+                    <label for="appt">To:</label><br>
+                        <input type="time" id="appt" name="appt"> <select name="time1" id="time1">
+                            
+                        <option selected>AM</option>
+                        <option>PM</option>
+                        </select><br><br>
+                        <b>Select The No. Of People:</b> <select name="ppl" id="ppl">
+                            <option selected>-----Select -----</option>
+                            <option>50-100</option>
+                            <option>100-200</option>
+                            <option>200-350</option>
+                            <option>>400</option>
+                            </select><br><br>
+                    <table  align="center">
+                        <tr>
+                            <th>Hall No.</th>
+                            <th>Capacity</th>
+                        </tr>
+                        <tr>
+                            <td>Hall-1</td>
+                            <td>50-100</td>
+                        </tr>
+                        <tr>
+                            <td>Hall-2</td>
+                            <td>100-200</td>
+                        </tr>
+                        <tr>
+                            <td>Hall-3</td>
+                            <td>200-350</td>
+                        </tr>
+                        <tr>
+                            <td>Hall-4</td>
+                            <td>>400</td>
+                        </tr>
+
+
+
+                    </table><br><br>
+            </fieldset>
+        </form>
+    </body>
+</html>
